@@ -5,7 +5,8 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  distDir: '.next-build',
+  // 本地开发使用 .next-build 规避 Windows 缓存问题；GitHub Pages 静态导出使用默认目录
+  distDir: isGithubPages ? '.next' : '.next-build',
   ...(isGithubPages
     ? {
         output: 'export',
