@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T08:37:55.303Z",
+  "updatedAt": "2026-11-27T05:40:05.002Z",
   "agentMode": "多源实时检索 + 规则分类模式",
   "sources": [
     "arXiv (cs.RO)",
@@ -14,100 +14,100 @@
   },
   "items": [
     {
-      "id": "gh-1411978943",
-      "title": "OpenSenseNova/SenseNova-RoboRSI (★ 1055)",
-      "org": "GitHub · OpenSenseNova",
-      "date": "2026-11-26",
-      "type": "开源框架",
-      "tag": "Benchmark & Eval",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】A unified framework for building, evaluating, and recursively improving embodied agents. 🚀",
-      "url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "id": "gh-1387065519",
-      "title": "DAGroup-PKU/PyRUA-Lean (★ 292)",
-      "org": "GitHub · DAGroup-PKU",
-      "date": "2026-11-26",
-      "type": "VLA 模型",
-      "tag": "VLA / Manipulation",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens",
-      "url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "id": "gh-1298349812",
-      "title": "Roboparty/Party_OS (★ 221)",
-      "org": "GitHub · Roboparty",
-      "date": "2026-11-26",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】A Humanoid System build by RoboParty_Lab",
-      "url": "https://github.com/Roboparty/Party_OS",
-      "lastVerified": "2026-11-26"
-    },
-    {
-      "id": "gh-1082733610",
-      "title": "DexForce/EmbodiChain (★ 244)",
-      "org": "GitHub · DexForce",
-      "date": "2026-11-26",
-      "type": "开源框架",
-      "tag": "Embodied AI Open-Source",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】An end-to-end, GPU-accelerated, and modular platform for building generalized Embodied Intelligence.",
-      "url": "https://github.com/DexForce/EmbodiChain",
-      "lastVerified": "2026-11-26"
-    },
-    {
       "id": "gh-875378461",
-      "title": "dimensionalOS/dimos (★ 4778)",
+      "title": "dimensionalOS/dimos (★ 4781)",
       "org": "GitHub · dimensionalOS",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "type": "RL 与运控",
       "tag": "RL / Locomotion / Sim2Real",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-ag",
       "url": "https://github.com/dimensionalOS/dimos",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
-      "id": "gh-1102275033",
-      "title": "sou350121/VLA-Handbook (★ 796)",
-      "org": "GitHub · sou350121",
-      "date": "2026-11-26",
+      "id": "gh-1075212517",
+      "title": "worv-ai/D2E (★ 96)",
+      "org": "GitHub · worv-ai",
+      "date": "2026-11-27",
       "type": "VLA 模型",
       "tag": "VLA / Manipulation",
       "source": "GitHub",
-      "highlight": "【GitHub 热门开源】本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
-      "url": "https://github.com/sou350121/VLA-Handbook",
-      "lastVerified": "2026-11-26"
+      "highlight": "【GitHub 热门开源】D2E: Scaling Vision-Action Pretraining on Desktop Data for Transfer to Embodied AI [ICLR 2026]",
+      "url": "https://github.com/worv-ai/D2E",
+      "lastVerified": "2026-11-27"
     },
     {
-      "id": "gh-1330474301",
-      "title": "lobehub/awesome-rsi (★ 1110)",
-      "org": "GitHub · lobehub",
-      "date": "2026-11-26",
+      "id": "gh-1411978943",
+      "title": "OpenSenseNova/SenseNova-RoboRSI (★ 1096)",
+      "org": "GitHub · OpenSenseNova",
+      "date": "2026-11-27",
       "type": "开源框架",
       "tag": "Benchmark & Eval",
       "source": "GitHub",
-      "highlight": "【GitHub 热门开源】A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
-      "url": "https://github.com/lobehub/awesome-rsi",
-      "lastVerified": "2026-11-26"
+      "highlight": "【GitHub 热门开源】A unified framework for building, evaluating, and recursively improving embodied agents. 🚀",
+      "url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "id": "gh-949984901",
+      "title": "wadeKeith/Awesome-Embodied-AI (★ 255)",
+      "org": "GitHub · wadeKeith",
+      "date": "2026-11-27",
+      "type": "开源框架",
+      "tag": "Benchmark & Eval",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Curated embodied AI list: surveys, VLA models, datasets, simulators, humanoids, robot learning, and safety resources.",
+      "url": "https://github.com/wadeKeith/Awesome-Embodied-AI",
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "id": "gh-1367271141",
+      "title": "zjwzcx/Awesome-Astra-Embodied-AI (★ 1252)",
+      "org": "GitHub · zjwzcx",
+      "date": "2026-11-27",
+      "type": "开源框架",
+      "tag": "Embodied AI Open-Source",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】GPT-6 Astra for embodied AI and robotics.",
+      "url": "https://github.com/zjwzcx/Awesome-Astra-Embodied-AI",
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "id": "gh-748713144",
+      "title": "huggingface/lerobot (★ 29113)",
+      "org": "GitHub · huggingface",
+      "date": "2026-11-27",
+      "type": "开源框架",
+      "tag": "Embodied AI Open-Source",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
+      "url": "https://github.com/huggingface/lerobot",
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "gh-567038244",
-      "title": "isaac-sim/IsaacLab (★ 8730)",
+      "title": "isaac-sim/IsaacLab (★ 8732)",
       "org": "GitHub · isaac-sim",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "type": "RL 与运控",
       "tag": "RL / Locomotion / Sim2Real",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】Unified framework for robot learning with multi-physics/renderer support",
       "url": "https://github.com/isaac-sim/IsaacLab",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "id": "gh-1457432822",
+      "title": "Hebbian-Robotics/rua (★ 124)",
+      "org": "GitHub · Hebbian-Robotics",
+      "date": "2026-11-27",
+      "type": "开源框架",
+      "tag": "Embodied AI Open-Source",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Hebbian Robot-Use Agents (RUA)",
+      "url": "https://github.com/Hebbian-Robotics/rua",
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34914v1",
@@ -119,7 +119,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts they were trained on: when objects are moved or obsta...",
       "url": "http://arxiv.org/abs/2611.34914v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34864v1",
@@ -131,7 +131,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA...",
       "url": "http://arxiv.org/abs/2611.34864v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34778v1",
@@ -143,7 +143,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D...",
       "url": "http://arxiv.org/abs/2611.34778v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34741v1",
@@ -155,7 +155,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Robot trajectories naturally decompose into variable-length phases with distinct semantic intents, such as reaching, grasping, and lifting. However, training policies to ...",
       "url": "http://arxiv.org/abs/2611.34741v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34698v1",
@@ -167,7 +167,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Pretrained vision-language-action (VLA) models rarely satisfy all behavioral requirements of a new platform, and teams without a large deployed fleet lack the data to add...",
       "url": "http://arxiv.org/abs/2611.34698v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34569v1",
@@ -179,7 +179,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Humanoid robots on deformable elastic terrains face a surface whose position and motion are coupled in space and time: deflection and rebound persist between contacts, an...",
       "url": "http://arxiv.org/abs/2611.34569v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34644v1",
@@ -191,7 +191,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Many embodied world models predict future states in latent spaces optimized for RGB reconstruction, which do not explicitly prioritize object-level semantics and geometry...",
       "url": "http://arxiv.org/abs/2611.34644v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34509v1",
@@ -203,7 +203,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Latent world models plan in a compact latent space by predicting the outcomes of actions. Their planners judge a plan by the latent distance between its predicted end sta...",
       "url": "http://arxiv.org/abs/2611.34509v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34422v1",
@@ -215,7 +215,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】World models and vision-language-action policy models are increasingly proposed as foundations for robot manipulation. They predict how scenes evolve and which actions to...",
       "url": "http://arxiv.org/abs/2611.34422v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34302v1",
@@ -227,7 +227,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Human videos are abundant and cheap to obtain, whereas robot trajectories remain scarce and costly, making zero-shot skill transfer from a single human demonstration an a...",
       "url": "http://arxiv.org/abs/2611.34302v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.34288v1",
@@ -239,7 +239,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Embodied world models aim to predict future interactions that are both visually realistic and physically consistent. Yet explicit 3D motion prediction alone does not guar...",
       "url": "http://arxiv.org/abs/2611.34288v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.33498v1",
@@ -251,7 +251,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Passive single-photon avalanche diode (SPAD) cameras provide short-exposure observations for low-light perception, but collecting task annotations for these sensors remai...",
       "url": "http://arxiv.org/abs/2611.33498v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.33407v1",
@@ -263,7 +263,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Agile humanoid locomotion requires controllers that can adapt to rapidly changing motion demands while remaining stable and robust. Recent locomotion controllers are typi...",
       "url": "http://arxiv.org/abs/2611.33407v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.32665v2",
@@ -275,7 +275,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Vision-language-action (VLA) models have achieved strong results in arm-centric manipulation, yet humanoid whole-body control (WBC) requires dynamic balance and tightly c...",
       "url": "http://arxiv.org/abs/2611.32665v2",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "arxiv-2611.32523v1",
@@ -287,7 +287,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Visual-inertial-leg (VIL) state estimation offers cost-effective localization for legged robots, adding only a camera to the onboard IMU and joint encoders. However, lear...",
       "url": "http://arxiv.org/abs/2611.32523v1",
-      "lastVerified": "2026-11-26"
+      "lastVerified": "2026-11-27"
     }
   ]
 }
