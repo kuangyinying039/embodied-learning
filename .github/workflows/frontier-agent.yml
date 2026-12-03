@@ -8,10 +8,19 @@ on:
 
 permissions:
   contents: write
+  actions: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   update-frontier:
     runs-on: ubuntu-latest
+    outputs:
+      has_update: ${{ steps.commit.outputs.has_update }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -31,13 +40,54 @@ jobs:
         run: node scripts/frontier-agent.mjs
 
       - name: Commit & push updated frontier data
+        id: commit
         run: |
           git config user.name "Embodied-Frontier-Agent[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/frontier-live.json
           if git diff --staged --quiet; then
             echo "No new frontier updates today."
+            echo "has_update=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore(agent): update embodied AI frontier radar ($(date +%Y-%m-%d))"
             git push
+            echo "has_update=true" >> "$GITHUB_OUTPUT"
           fi
+
+  # GITHUB_TOKEN 的 push 不会自动触发 Deploy workflow，因此在这里直接重建并发布 Pages
+  rebuild-pages:
+    needs: update-frontier
+    if: always() && (needs.update-frontier.result == 'success')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site for GitHub Pages
+        env:
+          GITHUB_PAGES: 'true'
+          NEXT_PUBLIC_BASE_PATH: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && '' || format('/{0}', github.event.repository.name) }}
+        run: npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
