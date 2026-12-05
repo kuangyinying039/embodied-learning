@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:52:25.922Z",
+  "updatedAt": "2026-12-05T04:57:38.835Z",
   "agentMode": "多源实时检索 + 规则分类模式",
   "sources": [
     "arXiv (cs.RO)",
@@ -14,100 +14,100 @@
   },
   "items": [
     {
-      "id": "gh-748713144",
-      "title": "huggingface/lerobot (★ 29238)",
-      "org": "GitHub · huggingface",
-      "date": "2026-12-04",
+      "id": "gh-952589852",
+      "title": "ZJU-OmniAI/Embodied-Omni (★ 274)",
+      "org": "GitHub · ZJU-OmniAI",
+      "date": "2026-12-05",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
-      "highlight": "【GitHub 热门开源】🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
-      "url": "https://github.com/huggingface/lerobot",
-      "lastVerified": "2026-12-04"
+      "highlight": "【GitHub 热门开源】Embodied-Reasoner Embodied‑Navigator Embodied‑Memory",
+      "url": "https://github.com/ZJU-OmniAI/Embodied-Omni",
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "gh-1102275033",
       "title": "sou350121/VLA-Handbook (★ 811)",
       "org": "GitHub · sou350121",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "type": "VLA 模型",
       "tag": "VLA / Manipulation",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
       "url": "https://github.com/sou350121/VLA-Handbook",
-      "lastVerified": "2026-12-04"
-    },
-    {
-      "id": "gh-712225112",
-      "title": "Genesis-Embodied-AI/genesis-world (★ 30360)",
-      "org": "GitHub · Genesis-Embodied-AI",
-      "date": "2026-12-04",
-      "type": "开源框架",
-      "tag": "Embodied AI Open-Source",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Simulation platform for general-purpose robotics & embodied AI learning.",
-      "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
-      "lastVerified": "2026-12-04"
-    },
-    {
-      "id": "gh-1151396604",
-      "title": "DravenALG/awesome-vla-wam (★ 1075)",
-      "org": "GitHub · DravenALG",
-      "date": "2026-12-04",
-      "type": "开源框架",
-      "tag": "World Model / WAM",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】A Curated List of Vision-Language-Action (VLA) and World Action Models (WAM) Research and Beyond",
-      "url": "https://github.com/DravenALG/awesome-vla-wam",
-      "lastVerified": "2026-12-04"
-    },
-    {
-      "id": "gh-567038244",
-      "title": "isaac-sim/IsaacLab (★ 8794)",
-      "org": "GitHub · isaac-sim",
-      "date": "2026-12-04",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Unified framework for robot learning with multi-physics/renderer support",
-      "url": "https://github.com/isaac-sim/IsaacLab",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "gh-1156882085",
       "title": "vivekchand/clawmetry (★ 440)",
       "org": "GitHub · vivekchand",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "type": "RL 与运控",
       "tag": "RL / Locomotion / Sim2Real",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】Observability and governance for digital agents and physical AI. Monitor Claude Code, Codex, Cursor and OpenClaw: sessions, tool calls, tokens and spend. Connect robot in",
       "url": "https://github.com/vivekchand/clawmetry",
-      "lastVerified": "2026-12-04"
-    },
-    {
-      "id": "gh-1218819993",
-      "title": "baidu-baige/LoongForge (★ 1009)",
-      "org": "GitHub · baidu-baige",
-      "date": "2026-12-04",
-      "type": "开源框架",
-      "tag": "World Model / WAM",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs. Supports Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZe",
-      "url": "https://github.com/baidu-baige/LoongForge",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "gh-1457432822",
-      "title": "Hebbian-Robotics/rua (★ 130)",
+      "title": "Hebbian-Robotics/rua (★ 131)",
       "org": "GitHub · Hebbian-Robotics",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】Hebbian Robot-Use Agents (RUA)",
       "url": "https://github.com/Hebbian-Robotics/rua",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "gh-567038244",
+      "title": "isaac-sim/IsaacLab (★ 8796)",
+      "org": "GitHub · isaac-sim",
+      "date": "2026-12-05",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Unified framework for robot learning with multi-physics/renderer support",
+      "url": "https://github.com/isaac-sim/IsaacLab",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "gh-1424375213",
+      "title": "Animan-AI/DuckBuddy (★ 105)",
+      "org": "GitHub · Animan-AI",
+      "date": "2026-12-05",
+      "type": "开源框架",
+      "tag": "Embodied AI Open-Source",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Your real-life buddy duck: an open-source embodied AI robot duck that walks, hears, sees, and has a life of its own. 让 DuckBuddy 成为你真正的生活伙伴鸭：开源具身智能小鸭机器人，运动、语音、视觉与生命层全部跑在机",
+      "url": "https://github.com/Animan-AI/DuckBuddy",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "gh-1176761185",
+      "title": "project-instinct/InstinctMJ (★ 384)",
+      "org": "GitHub · project-instinct",
+      "date": "2026-12-05",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】mjlab-native port of InstinctLab for humanoid RL and Project-Instinct workflows.",
+      "url": "https://github.com/project-instinct/InstinctMJ",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "gh-439439857",
+      "title": "StanfordVL/BEHAVIOR-1K (★ 1817)",
+      "org": "GitHub · StanfordVL",
+      "date": "2026-12-05",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】BEHAVIOR-1K: a platform for accelerating Embodied AI research. Join our Discord for support: https://discord.gg/bccR5vGFEx",
+      "url": "https://github.com/StanfordVL/BEHAVIOR-1K",
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06308v1",
@@ -119,7 +119,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. Ho...",
       "url": "http://arxiv.org/abs/2612.06308v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06252v1",
@@ -131,7 +131,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. How...",
       "url": "http://arxiv.org/abs/2612.06252v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06133v1",
@@ -143,7 +143,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: ...",
       "url": "http://arxiv.org/abs/2612.06133v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06076v1",
@@ -155,7 +155,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Generative robot policies and planners are fit to demonstrations, so sampling them mostly returns paths close to the ones they were shown, even when other valid paths wou...",
       "url": "http://arxiv.org/abs/2612.06076v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06067v1",
@@ -167,7 +167,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers canno...",
       "url": "http://arxiv.org/abs/2612.06067v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.05666v1",
@@ -179,7 +179,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning...",
       "url": "http://arxiv.org/abs/2612.05666v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.05265v1",
@@ -191,7 +191,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Imitation learning policies are prone to compounding errors during rollout. Improving robustness typically requires multiple iterations of policy evaluation and human cor...",
       "url": "http://arxiv.org/abs/2612.05265v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.05191v1",
@@ -203,7 +203,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, g...",
       "url": "http://arxiv.org/abs/2612.05191v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.04860v1",
@@ -215,7 +215,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Equipping quadruped robots with manipulators significantly expands their operational workspace. However, for small-scale systems constrained by limited joint torques, ach...",
       "url": "http://arxiv.org/abs/2612.04860v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06199v1",
@@ -227,7 +227,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers r...",
       "url": "http://arxiv.org/abs/2612.06199v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06159v1",
@@ -239,7 +239,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories o...",
       "url": "http://arxiv.org/abs/2612.06159v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.06153v1",
@@ -251,7 +251,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined...",
       "url": "http://arxiv.org/abs/2612.06153v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.05956v1",
@@ -263,7 +263,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Move the camera away from its training view, and a robot policy often fails, although the task has not changed. The move changes what the policy sees, not what its action...",
       "url": "http://arxiv.org/abs/2612.05956v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "arxiv-2612.03747v1",
@@ -275,7 +275,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domai...",
       "url": "http://arxiv.org/abs/2612.03747v1",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-05"
     }
   ]
 }
