@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:44:37.917Z",
+  "updatedAt": "2026-12-18T02:58:23.512Z",
   "agentMode": "多源实时检索 + 规则分类模式",
   "sources": [
     "arXiv (cs.RO)",
@@ -15,159 +15,171 @@
   "items": [
     {
       "id": "gh-1497483964",
-      "title": "LambdaHumanoid/Awesome-skydive-robotics (★ 100)",
+      "title": "LambdaHumanoid/Awesome-skydive-robotics (★ 167)",
       "org": "GitHub · LambdaHumanoid",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "type": "开源框架",
       "tag": "Benchmark & Eval",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】🪂 Can Skydive control robots? An open collection of experiments, demos, and benchmarks exploring computer use for embodied AI.",
       "url": "https://github.com/LambdaHumanoid/Awesome-skydive-robotics",
-      "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "gh-748713144",
-      "title": "huggingface/lerobot (★ 29524)",
-      "org": "GitHub · huggingface",
-      "date": "2026-12-17",
-      "type": "开源框架",
-      "tag": "Embodied AI Open-Source",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
-      "url": "https://github.com/huggingface/lerobot",
-      "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "gh-1457432822",
-      "title": "Hebbian-Robotics/rua (★ 167)",
-      "org": "GitHub · Hebbian-Robotics",
-      "date": "2026-12-17",
-      "type": "开源框架",
-      "tag": "Embodied AI Open-Source",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Hebbian Robot-Use Agents (RUA)",
-      "url": "https://github.com/Hebbian-Robotics/rua",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "gh-1349410105",
       "title": "rokbenko/roboglot (★ 305)",
       "org": "GitHub · rokbenko",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM for its brain. Robots that have never met check ea",
       "url": "https://github.com/rokbenko/roboglot",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "gh-567038244",
-      "title": "isaac-sim/IsaacLab (★ 8880)",
-      "org": "GitHub · isaac-sim",
-      "date": "2026-12-17",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Unified framework for robot learning with multi-physics/renderer support",
-      "url": "https://github.com/isaac-sim/IsaacLab",
-      "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "gh-909236062",
-      "title": "Yuxing-Wang-THU/SurveyBrainBody (★ 326)",
-      "org": "GitHub · Yuxing-Wang-THU",
-      "date": "2026-12-17",
+      "id": "gh-1457432822",
+      "title": "Hebbian-Robotics/rua (★ 173)",
+      "org": "GitHub · Hebbian-Robotics",
+      "date": "2026-12-18",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
-      "highlight": "【GitHub 热门开源】[IEEE TEVC] Embodied Co-Design for Rapidly Evolving Agents: Taxonomy, Frontiers, and Challenges",
-      "url": "https://github.com/Yuxing-Wang-THU/SurveyBrainBody",
-      "lastVerified": "2026-12-17"
+      "highlight": "【GitHub 热门开源】Hebbian Robot-Use Agents (RUA)",
+      "url": "https://github.com/Hebbian-Robotics/rua",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "gh-668159220",
-      "title": "zchoi/Awesome-Embodied-Robotics-and-Agent (★ 1937)",
+      "title": "zchoi/Awesome-Embodied-Robotics-and-Agent (★ 1938)",
       "org": "GitHub · zchoi",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】This is a curated list of \"Embodied AI or robot with Large Language Models\" research. Watch this repository for the latest updates! 🔥",
       "url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "gh-875378461",
-      "title": "dimensionalOS/dimos (★ 4862)",
-      "org": "GitHub · dimensionalOS",
-      "date": "2026-12-17",
+      "id": "gh-1387065519",
+      "title": "DAGroup-PKU/PyRUA-Lean (★ 540)",
+      "org": "GitHub · DAGroup-PKU",
+      "date": "2026-12-18",
+      "type": "VLA 模型",
+      "tag": "VLA / Manipulation",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens",
+      "url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "gh-1037741738",
+      "title": "RLinf/RLinf (★ 5822)",
+      "org": "GitHub · RLinf",
+      "date": "2026-12-18",
       "type": "RL 与运控",
       "tag": "RL / Locomotion / Sim2Real",
       "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-ag",
-      "url": "https://github.com/dimensionalOS/dimos",
-      "lastVerified": "2026-12-17"
+      "highlight": "【GitHub 热门开源】RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI",
+      "url": "https://github.com/RLinf/RLinf",
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "arxiv-2612.25986v1",
-      "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
-      "org": "arXiv · Menglin Zou 等",
+      "id": "gh-567038244",
+      "title": "isaac-sim/IsaacLab (★ 8890)",
+      "org": "GitHub · isaac-sim",
+      "date": "2026-12-18",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Unified framework for robot learning with multi-physics/renderer support",
+      "url": "https://github.com/isaac-sim/IsaacLab",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "gh-1102275033",
+      "title": "sou350121/VLA-Handbook (★ 823)",
+      "org": "GitHub · sou350121",
+      "date": "2026-12-18",
+      "type": "VLA 模型",
+      "tag": "VLA / Manipulation",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
+      "url": "https://github.com/sou350121/VLA-Handbook",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.27445v1",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "org": "arXiv · Dwip Dalal 等",
       "date": "2026-12-16",
       "type": "世界模型",
       "tag": "World Model / WAM",
       "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Recent vision-language-action (VLA) models leverage future prediction to enhance robotic manipulation. However, many existing approaches predict future observations from ...",
-      "url": "http://arxiv.org/abs/2612.25986v1",
-      "lastVerified": "2026-12-17"
+      "highlight": "【arXiv 最新论文】Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an...",
+      "url": "http://arxiv.org/abs/2612.27445v1",
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "arxiv-2612.25979v1",
-      "title": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
-      "org": "arXiv · Jiayan Deng 等",
-      "date": "2026-12-16",
-      "type": "VLA 模型",
-      "tag": "VLA / Manipulation",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Driving vision-language-action models spend their inference on thousands of visual tokens. Most existing pruning methods read attention to decide which tokens to drop, wh...",
-      "url": "http://arxiv.org/abs/2612.25979v1",
-      "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "arxiv-2612.25949v1",
-      "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
-      "org": "arXiv · Donghyun Shin 等",
+      "id": "arxiv-2612.27404v1",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "org": "arXiv · Jin Hyeon Kim 等",
       "date": "2026-12-16",
       "type": "评测基准",
       "tag": "Benchmark & Eval",
       "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Vision-language-action (VLA) policies degrade under different deployment configurations such as repositioned cameras or reoriented robot bases even when tasks remain unch...",
-      "url": "http://arxiv.org/abs/2612.25949v1",
-      "lastVerified": "2026-12-17"
+      "highlight": "【arXiv 最新论文】Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, p...",
+      "url": "http://arxiv.org/abs/2612.27404v1",
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "arxiv-2612.25945v1",
-      "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
-      "org": "arXiv · Jinhyung Kim 等",
+      "id": "arxiv-2612.27334v1",
+      "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+      "org": "arXiv · Naman Shah 等",
+      "date": "2026-12-16",
+      "type": "世界模型",
+      "tag": "World Model / WAM",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or...",
+      "url": "http://arxiv.org/abs/2612.27334v1",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.26856v1",
+      "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
+      "org": "arXiv · GigaBrain Team 等",
+      "date": "2026-12-16",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Precise robotic manipulation requires adapting learned skills to the poses, contacts, and execution errors encountered in deployment. We present GigaBrain-R0, a flexible ...",
+      "url": "http://arxiv.org/abs/2612.26856v1",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.26742v1",
+      "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+      "org": "arXiv · Xingping Chen 等",
       "date": "2026-12-16",
       "type": "评测基准",
       "tag": "Benchmark & Eval",
       "source": "arXiv",
-      "highlight": "【arXiv 最新论文】In real-world robot deployment, objects are often in motion and the same task repeats, so a policy must act on targets that move. Existing tabletop benchmarks for vision-...",
-      "url": "http://arxiv.org/abs/2612.25945v1",
-      "lastVerified": "2026-12-17"
+      "highlight": "【arXiv 最新论文】Robot manipulation often requires information from past observations to guide current actions. We present a self-evolving harness that combines GPT-6 Astra with the offic...",
+      "url": "http://arxiv.org/abs/2612.26742v1",
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "arxiv-2612.25825v1",
-      "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
-      "org": "arXiv · Yusei Koen 等",
+      "id": "arxiv-2612.26433v1",
+      "title": "Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins",
+      "org": "arXiv · Marvin Seegert 等",
       "date": "2026-12-16",
-      "type": "评测基准",
-      "tag": "Benchmark & Eval",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
       "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Vision-Language-Action (VLA) models perform strongly across diverse language-conditioned manipulation tasks but remain sensitive to camera viewpoint changes. Recent 3D-aw...",
-      "url": "http://arxiv.org/abs/2612.25825v1",
-      "lastVerified": "2026-12-17"
+      "highlight": "【arXiv 最新论文】Microphones on autonomous vehicles can detect sirens and occluded road users, and road-acoustics simulators increasingly supply training and test data for these functions...",
+      "url": "http://arxiv.org/abs/2612.26433v1",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "arxiv-2612.26114v1",
@@ -179,7 +191,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves re...",
       "url": "http://arxiv.org/abs/2612.26114v1",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "arxiv-2612.26057v1",
@@ -191,7 +203,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. Behavior Foundation Models...",
       "url": "http://arxiv.org/abs/2612.26057v1",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "arxiv-2612.25700v1",
@@ -203,31 +215,55 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID...",
       "url": "http://arxiv.org/abs/2612.25700v1",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "arxiv-2612.26362v1",
-      "title": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
-      "org": "arXiv · Lisheng Chen 等",
+      "id": "arxiv-2612.26939v1",
+      "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+      "org": "arXiv · Shiqin Nie 等",
       "date": "2026-12-16",
       "type": "世界模型",
       "tag": "World Model / WAM",
       "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed ...",
-      "url": "http://arxiv.org/abs/2612.26362v1",
-      "lastVerified": "2026-12-17"
+      "highlight": "【arXiv 最新论文】Adapting large video models to robot world modeling requires action following and interaction consistency to persist over minutes. We present EtherWM, which adapts 33B Mi...",
+      "url": "http://arxiv.org/abs/2612.26939v1",
+      "lastVerified": "2026-12-18"
     },
     {
-      "id": "arxiv-2612.25726v1",
-      "title": "Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning",
-      "org": "arXiv · Daniel Zhao 等",
+      "id": "arxiv-2612.26920v1",
+      "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+      "org": "arXiv · Zeyi Liu 等",
       "date": "2026-12-16",
       "type": "世界模型",
       "tag": "World Model / WAM",
       "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measurin...",
-      "url": "http://arxiv.org/abs/2612.25726v1",
-      "lastVerified": "2026-12-17"
+      "highlight": "【arXiv 最新论文】Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from ...",
+      "url": "http://arxiv.org/abs/2612.26920v1",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.26579v1",
+      "title": "Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning",
+      "org": "arXiv · Andrei-Carlo Papuc 等",
+      "date": "2026-12-16",
+      "type": "世界模型",
+      "tag": "World Model / WAM",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Robots operating in interactive environments must anticipate how their actions affect both their own state and the surrounding world. We address this challenge with a mot...",
+      "url": "http://arxiv.org/abs/2612.26579v1",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "arxiv-2612.26425v1",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "org": "arXiv · Qin Zhao 等",
+      "date": "2026-12-16",
+      "type": "世界模型",
+      "tag": "World Model / WAM",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagine...",
+      "url": "http://arxiv.org/abs/2612.26425v1",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "arxiv-2612.24826v1",
@@ -239,43 +275,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Planning paths or trajectories for robot navigation requires understanding scene geometry and traversability. Classic approaches rely on accurate 3D maps to define occupa...",
       "url": "http://arxiv.org/abs/2612.24826v1",
-      "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "arxiv-2612.24638v1",
-      "title": "Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control",
-      "org": "arXiv · Hang Zhou 等",
-      "date": "2026-12-15",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Human-like path-conditioned humanoid locomotion presents two challenges. Local path commands underspecify whole-body coordination, and closed-loop policy adaptation can d...",
-      "url": "http://arxiv.org/abs/2612.24638v1",
-      "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "arxiv-2612.24933v1",
-      "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
-      "org": "arXiv · Xinjiang Wang 等",
-      "date": "2026-12-15",
-      "type": "世界模型",
-      "tag": "World Model / WAM",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model th...",
-      "url": "http://arxiv.org/abs/2612.24933v1",
-      "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "arxiv-2612.24835v1",
-      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-      "org": "arXiv · Pingxin Ku 等",
-      "date": "2026-12-15",
-      "type": "世界模型",
-      "tag": "World Model / WAM",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and...",
-      "url": "http://arxiv.org/abs/2612.24835v1",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     }
   ]
 }
