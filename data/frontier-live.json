@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:05:40.170Z",
+  "updatedAt": "2027-01-01T04:24:08.489Z",
   "agentMode": "多源实时检索 + 规则分类模式",
   "sources": [
     "arXiv (cs.RO)",
@@ -14,160 +14,208 @@
   },
   "items": [
     {
-      "id": "gh-1243186073",
-      "title": "wuyi2121/TravExplorer (★ 229)",
-      "org": "GitHub · wuyi2121",
-      "date": "2026-12-31",
+      "id": "gh-1338681838",
+      "title": "Hebbian-Robotics/hflow (★ 323)",
+      "org": "GitHub · Hebbian-Robotics",
+      "date": "2027-01-01",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
-      "highlight": "【GitHub 热门开源】TravExplorer: Cross-Floor Embodied Exploration via Traversability-Aware 3D Planning",
-      "url": "https://github.com/wuyi2121/TravExplorer",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "gh-748713144",
-      "title": "huggingface/lerobot (★ 29809)",
-      "org": "GitHub · huggingface",
-      "date": "2026-12-31",
-      "type": "开源框架",
-      "tag": "Embodied AI Open-Source",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
-      "url": "https://github.com/huggingface/lerobot",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "gh-1290658774",
-      "title": "dexmal/opendm (★ 2660)",
-      "org": "GitHub · dexmal",
-      "date": "2026-12-31",
-      "type": "开源框架",
-      "tag": "Embodied AI Open-Source",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】An Open-World Foundation Model for General-Purpose Embodied Intelligence.",
-      "url": "https://github.com/dexmal/opendm",
-      "lastVerified": "2026-12-31"
+      "highlight": "【GitHub 热门开源】SDK for robotics teams to verify the quality of their data used for AI model training.",
+      "url": "https://github.com/Hebbian-Robotics/hflow",
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "gh-1269449119",
-      "title": "ibuilder/massing (★ 158)",
+      "title": "ibuilder/massing (★ 159)",
       "org": "GitHub · ibuilder",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】Open, self-hosted, IFC-native AEC platform: web BIM viewer + modeling, a ~100-module GC portal (RFIs, pay apps, CPM, construction accounting — double-entry GL/WIP → Quick",
       "url": "https://github.com/ibuilder/massing",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "gh-10687368",
       "title": "openclonk/openclonk (★ 417)",
       "org": "GitHub · openclonk",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "type": "RL 与运控",
       "tag": "RL / Locomotion / Sim2Real",
       "source": "GitHub",
       "highlight": "【GitHub 热门开源】A free multiplayer action game where you control small and nimble humanoids",
       "url": "https://github.com/openclonk/openclonk",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
-      "id": "gh-968545245",
-      "title": "open-embodied/open-embodied (★ 1098)",
-      "org": "GitHub · open-embodied",
+      "id": "gh-1102275033",
+      "title": "sou350121/VLA-Handbook (★ 837)",
+      "org": "GitHub · sou350121",
+      "date": "2027-01-01",
+      "type": "VLA 模型",
+      "tag": "VLA / Manipulation",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
+      "url": "https://github.com/sou350121/VLA-Handbook",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "gh-1418855373",
+      "title": "mbzuai-nlp/ChemLab (★ 203)",
+      "org": "GitHub · mbzuai-nlp",
+      "date": "2027-01-01",
+      "type": "开源框架",
+      "tag": "Embodied AI Open-Source",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Physical agentic infrastructure for science: one command line through which AI agents and robots run lab instruments and five whole laboratories, with checkers and traini",
+      "url": "https://github.com/mbzuai-nlp/ChemLab",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "gh-712225112",
+      "title": "Genesis-Embodied-AI/genesis-world (★ 30606)",
+      "org": "GitHub · Genesis-Embodied-AI",
+      "date": "2027-01-01",
+      "type": "开源框架",
+      "tag": "Embodied AI Open-Source",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Simulation platform for general-purpose robotics & embodied AI learning.",
+      "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "gh-614781866",
+      "title": "NeLy-EPFL/flygym (★ 439)",
+      "org": "GitHub · NeLy-EPFL",
+      "date": "2027-01-01",
+      "type": "开源框架",
+      "tag": "Embodied AI Open-Source",
+      "source": "GitHub",
+      "highlight": "【GitHub 热门开源】Simulating embodied sensorimotor control with NeuroMechFly v2",
+      "url": "https://github.com/NeLy-EPFL/flygym",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50728v1",
+      "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+      "org": "arXiv · Yoshihiro Sato 等",
+      "date": "2026-12-31",
+      "type": "VLA 模型",
+      "tag": "VLA / Manipulation",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Ope...",
+      "url": "http://arxiv.org/abs/2612.50728v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50662v1",
+      "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+      "org": "arXiv · Xuji Zhang 等",
+      "date": "2026-12-31",
+      "type": "评测基准",
+      "tag": "Benchmark & Eval",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling b...",
+      "url": "http://arxiv.org/abs/2612.50662v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50598v1",
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "org": "arXiv · Marcin Spoczynski 等",
+      "date": "2026-12-31",
+      "type": "评测基准",
+      "tag": "Benchmark & Eval",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 ...",
+      "url": "http://arxiv.org/abs/2612.50598v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50583v1",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "org": "arXiv · Yongdong Wang 等",
+      "date": "2026-12-31",
+      "type": "评测基准",
+      "tag": "Benchmark & Eval",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, wh...",
+      "url": "http://arxiv.org/abs/2612.50583v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50536v1",
+      "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+      "org": "arXiv · Jingliang Gu 等",
+      "date": "2026-12-31",
+      "type": "评测基准",
+      "tag": "Benchmark & Eval",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs...",
+      "url": "http://arxiv.org/abs/2612.50536v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50881v1",
+      "title": "AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception",
+      "org": "arXiv · Pengfei Guo 等",
+      "date": "2026-12-31",
+      "type": "评测基准",
+      "tag": "Benchmark & Eval",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】A robot playing tennis must judge incoming shots while moving, even as its motion changes what it can observe and which strokes remain feasible on the next shot. We prese...",
+      "url": "http://arxiv.org/abs/2612.50881v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50307v1",
+      "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+      "org": "arXiv · Yuzhe Gu 等",
+      "date": "2026-12-31",
+      "type": "评测基准",
+      "tag": "Benchmark & Eval",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist h...",
+      "url": "http://arxiv.org/abs/2612.50307v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50214v1",
+      "title": "Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion",
+      "org": "arXiv · Xiaoyu Xu 等",
+      "date": "2026-12-31",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Humanoid locomotion on mountain trails remains challenging because a swing that clears one step can leave the robot unable to reach the next foothold. We present a learni...",
+      "url": "http://arxiv.org/abs/2612.50214v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.50194v1",
+      "title": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
+      "org": "arXiv · Siyuan Fan 等",
+      "date": "2026-12-31",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】Pairing a kinematic motion planner trained on human motion data with a pre-trained whole-body tracking controller, or tracker, gives humanoids natural gaits, but the trac...",
+      "url": "http://arxiv.org/abs/2612.50194v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "gh-362265708",
+      "title": "spear-sim/spear (★ 632)",
+      "org": "GitHub · spear-sim",
       "date": "2026-12-31",
       "type": "开源框架",
       "tag": "Embodied AI Open-Source",
       "source": "GitHub",
-      "highlight": "【GitHub 热门开源】open-embodied The open source robot system for embodied time",
-      "url": "https://github.com/open-embodied/open-embodied",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "gh-875378461",
-      "title": "dimensionalOS/dimos (★ 4914)",
-      "org": "GitHub · dimensionalOS",
-      "date": "2026-12-31",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-ag",
-      "url": "https://github.com/dimensionalOS/dimos",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "gh-567038244",
-      "title": "isaac-sim/IsaacLab (★ 9009)",
-      "org": "GitHub · isaac-sim",
-      "date": "2026-12-31",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "GitHub",
-      "highlight": "【GitHub 热门开源】Unified framework for robot learning with multi-physics/renderer support",
-      "url": "https://github.com/isaac-sim/IsaacLab",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.48608v1",
-      "title": "SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference",
-      "org": "arXiv · Weikai Xu 等",
-      "date": "2026-12-30",
-      "type": "评测基准",
-      "tag": "Benchmark & Eval",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1). However, running...",
-      "url": "http://arxiv.org/abs/2612.48608v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.48454v1",
-      "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
-      "org": "arXiv · Xiyue Xu 等",
-      "date": "2026-12-30",
-      "type": "世界模型",
-      "tag": "World Model / WAM",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anc...",
-      "url": "http://arxiv.org/abs/2612.48454v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.48262v1",
-      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
-      "org": "arXiv · Chang Wu 等",
-      "date": "2026-12-30",
-      "type": "VLA 模型",
-      "tag": "VLA / Manipulation",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrad...",
-      "url": "http://arxiv.org/abs/2612.48262v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.48217v1",
-      "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
-      "org": "arXiv · Amirmohammad Farzaneh 等",
-      "date": "2026-12-30",
-      "type": "评测基准",
-      "tag": "Benchmark & Eval",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a wide range of manipulatio...",
-      "url": "http://arxiv.org/abs/2612.48217v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.47940v1",
-      "title": "Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving",
-      "org": "arXiv · Jiyoung Jeong 等",
-      "date": "2026-12-30",
-      "type": "VLA 模型",
-      "tag": "VLA / Manipulation",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Robot factories offload heterogeneous vision-language-action (VLA) inference to shared multi-GPU servers under strict latency service-level objectives (SLOs). Executing o...",
-      "url": "http://arxiv.org/abs/2612.47940v1",
-      "lastVerified": "2026-12-31"
+      "highlight": "【GitHub 热门开源】SPEAR: A Simulator for Photorealistic Embodied AI Research",
+      "url": "https://github.com/spear-sim/spear",
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "arxiv-2612.47917v1",
@@ -179,19 +227,31 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Deploying general-purpose service robots in everyday environments requires solving diverse, long-horizon tasks reliably with practical amounts of demonstration data. Mono...",
       "url": "http://arxiv.org/abs/2612.47917v1",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
-      "id": "arxiv-2612.47760v1",
-      "title": "A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot",
-      "org": "arXiv · Yichen Jiang 等",
+      "id": "arxiv-2612.49355v1",
+      "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+      "org": "arXiv · Viet Dung Nguyen 等",
+      "date": "2026-12-30",
+      "type": "RL 与运控",
+      "tag": "RL / Locomotion / Sim2Real",
+      "source": "arXiv",
+      "highlight": "【arXiv 最新论文】In this work, we develop and study a novel instantiation of active inference in the context of neuromorphic computing; concretely, we propose the framework for what we ca...",
+      "url": "http://arxiv.org/abs/2612.49355v1",
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "arxiv-2612.49308v1",
+      "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+      "org": "arXiv · Zuojin Tang 等",
       "date": "2026-12-30",
       "type": "世界模型",
       "tag": "World Model / WAM",
       "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Learning-based seam tracking remains vulnerable to the sim-to-real gap, where policies that perform reliably in simulation may fail when deployed on physical robots. Obse...",
-      "url": "http://arxiv.org/abs/2612.47760v1",
-      "lastVerified": "2026-12-31"
+      "highlight": "【arXiv 最新论文】Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of founda...",
+      "url": "http://arxiv.org/abs/2612.49308v1",
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "arxiv-2612.48815v1",
@@ -203,7 +263,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic...",
       "url": "http://arxiv.org/abs/2612.48815v1",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "arxiv-2612.48625v1",
@@ -215,7 +275,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】How fast can GPU simulators generate training data for robot policies and physical world models? We measure seconds of validated trajectories committed to disk per GPU-ho...",
       "url": "http://arxiv.org/abs/2612.48625v1",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "arxiv-2612.48619v1",
@@ -227,67 +287,7 @@
       "source": "arXiv",
       "highlight": "【arXiv 最新论文】World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this...",
       "url": "http://arxiv.org/abs/2612.48619v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.48252v1",
-      "title": "Test-Time Morphology Adaptation for Shared Model-Based Control",
-      "org": "arXiv · Bingsheng Wei 等",
-      "date": "2026-12-30",
-      "type": "世界模型",
-      "tag": "World Model / WAM",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】An agent that controls many robot bodies with one learned model must eventually act in a body it was not trained on. Controllers conditioned on a body description are usu...",
-      "url": "http://arxiv.org/abs/2612.48252v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.48132v1",
-      "title": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
-      "org": "arXiv · Zixiang Ren 等",
-      "date": "2026-12-30",
-      "type": "世界模型",
-      "tag": "World Model / WAM",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Scaling end-to-end (E2E) autonomous driving typically relies on expanding dataset volume or online model capacity. Under standard trajectory imitation, however, each logg...",
-      "url": "http://arxiv.org/abs/2612.48132v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.47406v1",
-      "title": "One Trajectory, Whole-Body Control",
-      "org": "arXiv · Zhongxiang Lei 等",
-      "date": "2026-12-29",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motio...",
-      "url": "http://arxiv.org/abs/2612.47406v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.47093v1",
-      "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
-      "org": "arXiv · Lei Huang 等",
-      "date": "2026-12-29",
-      "type": "世界模型",
-      "tag": "World Model / WAM",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the...",
-      "url": "http://arxiv.org/abs/2612.47093v1",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "arxiv-2612.46251v1",
-      "title": "Code-Guided Policy Learning",
-      "org": "arXiv · Yaoyutong Shen 等",
-      "date": "2026-12-29",
-      "type": "RL 与运控",
-      "tag": "RL / Locomotion / Sim2Real",
-      "source": "arXiv",
-      "highlight": "【arXiv 最新论文】Recent advances in coding agents have demonstrated remarkable capabilities in solving complex robotic manipulation tasks by generating and iteratively refining executable...",
-      "url": "http://arxiv.org/abs/2612.46251v1",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     }
   ]
 }
